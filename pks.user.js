@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Papi Kos BOT V2 @otoonginhere
+// @name         Papi Kos Trainer @otoonginhere v2.4.1
 // @namespace    papikos-trainer
-// @version      2.5
+// @version      2.4.1
 // @match        https://play.mahbar.id/papikos*
 // @run-at       document-idle
 // @grant        none
