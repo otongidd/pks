@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Papi Kos Trainer v2.4.1
+// @name         Papi Kos Trainer @otoonginhere v2.4.1
 // @namespace    papikos-trainer
 // @version      2.4.1
 // @match        https://play.mahbar.id/papikos*
